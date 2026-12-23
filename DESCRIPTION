@@ -1,0 +1,21 @@
+Package: SPIN
+Title: Spatial Neighborhood Identification and Visualization
+Version: 0.1.0
+Authors@R:
+    person("Cui lab", email = "your.email@example.com",
+           role = c("aut", "cre"))
+Description: Provides tools to identify and visualize spatial neighborhoods
+    around selected cells in spatial transcriptomics data. Supports
+    cell selection by cell type and optional gene expression, spatial
+    neighbor identification within individual tissue sections, and
+    visualization of neighborhood composition and spatial distribution.
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    dbscan,
+    ggplot2,
+    RANN
+Suggests:
+    SeuratObject
